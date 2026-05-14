@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Grupo - Feira</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      background: #e0e0e0;
+      color: #333;
+      font-family: Arial;
+      text-align: center;
+      margin: 0;
+    }
+
+    h1 {
+      color: #444;
+      margin-top: 20px;
+      font-size: 28px;
+    }
+
+    /* BOTÕES */
+    .botoes button {
+      width: 90%;
+      max-width: 300px;
+      margin: 8px;
+      padding: 12px;
+      background: #555;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    .botoes button:hover {
+      background: #333;
+    }
+
+    /* INFO */
+    .info {
+      margin: 15px;
+      padding: 15px;
+      background: white;
+      border-radius: 10px;
+      display: none;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    /* CARDS */
+    .container {
+      display: flex;
+      overflow-x: auto;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .card {
+      min-width: 180px;
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      flex-shrink: 0;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    /* REGRAS */
+    .box {
+      margin: 15px;
+      padding: 15px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>📚 Grupo da Feira</h1>
+  <p>Clica no seu nome</p>
+
+  <!-- BOTÕES (7 PESSOAS) -->
+  <div class="botoes">
+    <button onclick="mostrar('p1')">pedro henrique</button>
+    <button onclick="mostrar('p2')">riany</button>
+    <button onclick="mostrar('p3')">leticia</button>
+    <button onclick="mostrar('p4')">beatriz</button>
+    <button onclick="mostrar('p5')">carlos adrian</button>
+    <button onclick="mostrar('p6')">samuel</button>
+    <button onclick="mostrar('p7')">felipe aquino</button>
+  </div>
+
+  <!-- INFO DOS INTEGRANTES -->
+
+  <div id="p1" class="info">
+    <h2>preto henrrique</h2>
+    <p>Função: ajudar com a vakinha e a fala e decoração e fala </p>
+    <p>Status: 0%</p>
+  </div>
+
+  <div id="p2" class="info">
+    <h2>riany</h2>
+    <p>Função: ajudar com a vakinha e comprar produtos</p>
+    <p>Status: 40%</p>
+  </div>
+
+  <div id="p3" class="info">
+    <h2>leticia</h2>
+    <p>Função: ajudar com a vakinha e liderar a equipe</p>
+    <p>Status: 97%</p>
+  </div>
+
+  <div id="p4" class="info">
+    <h2>beatriz</h2>
+    <p>Função: ajudar com a vakinha OU ajudar a decoração</p>
+    <p>Status: 0%</p>
+  </div>
+
+  <div id="p5" class="info">
+    <h2>carlos adrian</h2>
+    <p>Função: ajudar com a vakinha , decoração e fala.</p>
+    <p>Status: 0,0000000000000000000000000000%</p>
+  </div>
+
+  <div id="p6" class="info">
+    <h2>samuel</h2>
+    <p>Função: ajudar com decoração e fala e a vakinha </p>
+    <p>Status: 15%</p>
+  </div>
+
+  <div id="p7" class="info">
+    <h2>felipe aquino</h2>
+    <p>Função: ajudar com a vakinha e decoraçao e fala </p>
+    <p>Status:  50%</p>
+  </div>
+
+  <!-- ORGANIZAÇÃO -->
+  <div class="container">
+    <div class="card">
+      <h3>📋 Projeto</h3>
+      <p>Tema: povos indigenas do ceara</p>
+      <p>Objetivo: fazer uma apresentação de presta </p>
+    </div>
+
+    <div class="card">
+      <h3>📊 Tarefas</h3>
+      <p>montar uma maquete, cartolina , tnt , decoração </p>
+    </div>
+
+    <div class="card">
+      <h3>⚠️ Status</h3>
+      <p>Em andamento</p>
+    </div>
+
+    <div class="card">
+      <h3>📅 Prazo</h3>
+      <p>entre 10-20 de junho </p>
+    </div>
+  </div>
+
+  <!-- REGRAS -->
+  <div class="box">
+    <h3>📜 Regras</h3>
+    <p>• Todos participam  </p>
+    <p>• Respeitar prazos</p>
+    <p>• Ajudar o grupo</p>
+    <p>• sem piadas em momentos serios</p>
+    <p>• sem faltar na hora de fazer e apresentar</p>
+  </div>
+
+  <script>
+    function mostrar(id) {
+      let infos = document.querySelectorAll('.info');
+      infos.forEach(div => div.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
